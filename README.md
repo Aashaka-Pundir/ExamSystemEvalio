@@ -1,10 +1,6 @@
 # ExamSystemEvalio
 # 🚀 Evalio – Crash Recovery Exam System
 
-\<p align="center">   \<b>An Exam Management System Designed to Protect Student Progress Against Unexpected Interruptions.\</b> \</p>
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/Language-Java-orange?style=for-the-badge&logo=java](https://img.shields.io/badge/Language-Java-orange?style=for-the-badge\&logo=java)" />   \<img src="[https://img.shields.io/badge/Project-Academic%20PBL-blue?style=for-the-badge](https://img.shields.io/badge/Project-Academic%20PBL-blue?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Status-In%20Development-yellow?style=for-the-badge](https://img.shields.io/badge/Status-In%20Development-yellow?style=for-the-badge)" /> \</p>
-
 ---
 
 ## 📌 Table of Contents
@@ -209,10 +205,3 @@ Working on Evalio provides practical experience with:
 
 ---
 
-\<p align="center">
-&#x20; ⭐ If you find this project interesting, consider giving it a star!
-\</p>
-
-\<p align="center">
-&#x20; \<b>Built with Java | Designed for Reliable Examinations 💙\</b>
-\</p>
